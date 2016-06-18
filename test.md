@@ -18,15 +18,15 @@ You can also syntax-highlight some other cool stuff, like file diffs:
 Math forumlae use TeX. Some examples:
 
 ##### The quadratic equation
-$-b \pm \sqrt{b^2 - 4ac} \over 2a$
+$$-b \pm \sqrt{b^2 - 4ac} \over 2a$$
 
 ##### The probability of getting (k) heads when flipping (n) coins
-$\[P(E)   = {n \choose k} p^k (1-p)^{ n-k} \]$
+$$\[P(E)   = {n \choose k} p^k (1-p)^{ n-k} \]$$
 
 ##### The Lorenz Equations
-$\dot{x} = \sigma(y-x) \\ \dot{y} = \rho x - y - xz \\ \dot{z} = -\beta z + xy$
+$$\dot{x} = \sigma(y-x) \\ \dot{y} = \rho x - y - xz \\ \dot{z} = -\beta z + xy$$
 
 ##### The Cauchy-Schwarz Inequality
-$\[ \left( \sum_{k=1}^n a_k b_k \right)^2 \leq \left( \sum_{k=1}^n a_k^2 \right) \left( \sum_{k=1}^n b_k^2 \right) \]$
+$$\[ \left( \sum_{k=1}^n a_k b_k \right)^2 \leq \left( \sum_{k=1}^n a_k^2 \right) \left( \sum_{k=1}^n b_k^2 \right) \]$$
 
 [Math examples are from here](http://www.mathjax.org/demos/tex-samples/)
